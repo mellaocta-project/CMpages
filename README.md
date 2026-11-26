@@ -1,0 +1,2 @@
+# CMpages
+Course Manager Pages
